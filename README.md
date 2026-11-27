@@ -24,9 +24,9 @@ Can a data-driven model spot early signs of weak performance so HR can offer sup
 - The Logistic Regression model reached **~71% accuracy** on the test set.
 - K-Means produced three employee groups with different ratings, training scores and awards, which HR could use for targeted training plans.
 
-![K-Means clusters](outputs/kmeans_clusters.png)
-![Previous year rating](outputs/rating_histogram.png)
-![Feature pair plot](outputs/pairplot.png)
+![K-Means clusters](kmeans_clusters.png)
+![Previous year rating](rating_histogram.png)
+![Feature pair plot](pairplot.png)
 
 ## How to run
 
@@ -35,5 +35,5 @@ pip install pandas numpy scikit-learn matplotlib seaborn
 python hr_performance_analysis.py
 ```
 
-The charts are saved to `outputs/`. The full report is in `report/`.
+The script saves its charts to an `outputs/` folder. The full report is in `HR_Intelligence_Report.docx`.
 
